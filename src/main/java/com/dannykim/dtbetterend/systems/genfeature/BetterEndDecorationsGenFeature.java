@@ -1,4 +1,4 @@
-package com.dannykim.dtbetterend.systems.featuregen;
+package com.dannykim.dtbetterend.systems.genfeature;
 
 import com.dtteam.dynamictrees.api.configuration.ConfigurationProperty;
 import com.dtteam.dynamictrees.systems.genfeature.GenFeature;

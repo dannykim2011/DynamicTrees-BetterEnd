@@ -26,8 +26,7 @@
         "min_trunk_radius": 13
       }
     },
-    "dtbetterend:mound",
-    "dtbetterend:clear_volume"
+    "dtbetterend:mound"
   ],
   "texture_overrides": {
     "log": "betterend:block/dragon_tree_log_side",

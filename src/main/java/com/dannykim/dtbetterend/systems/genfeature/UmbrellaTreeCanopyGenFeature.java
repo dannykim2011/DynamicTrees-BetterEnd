@@ -1,4 +1,4 @@
-package com.dannykim.dtbetterend.systems.featuregen;
+package com.dannykim.dtbetterend.systems.genfeature;
 
 import com.dtteam.dynamictrees.api.configuration.ConfigurationProperty;
 import com.dtteam.dynamictrees.block.branch.BranchBlock;
@@ -80,21 +80,6 @@ public final class UmbrellaTreeCanopyGenFeature extends GenFeature {
         return UmbrellaTreeGrowthCanopy.postGrow(configuration, context);
     }
 
-    private static void clearShellObstacles(final LevelAccessor level, final BlockPos corePos,
-                                            final int desiredRadius) {
-        if (desiredRadius <= 8) return;
-        for (int x = -1; x <= 1; x++) for (int z = -1; z <= 1; z++) {
-            if (x == 0 && z == 0) continue;
-            final BlockPos pos = corePos.offset(x, 0, z);
-            if (!level.hasChunkAt(pos)) continue;
-            final BlockState state = level.getBlockState(pos);
-            if (state.isAir() || state.hasBlockEntity() || !state.getFluidState().isEmpty()
-                    || state.getBlock() instanceof SurfaceRootBlock || state.getBlock() instanceof BranchBlock
-                    || state.getBlock() instanceof TrunkShellBlock) continue;
-            level.setBlock(pos, Blocks.AIR.defaultBlockState(), Block.UPDATE_CLIENTS);
-        }
-    }
-
     private static boolean placeCanopies(final GenFeatureConfiguration configuration,
                                          final LevelAccessor level,
                                          final BlockPos rootPos,
@@ -126,7 +111,7 @@ public final class UmbrellaTreeCanopyGenFeature extends GenFeature {
         }
         final List<BlockPos> candidates = new ArrayList<>();
         candidates.add(candidate);
-        final BlockPos existingSecond = findSecondCrownEnd(candidate, endPoints, 14);
+        final BlockPos existingSecond = findSecondCrownEnd(candidate, endPoints, 12);
         if (existingSecond != null) {
             candidates.add(existingSecond);
         }
@@ -664,7 +649,6 @@ public final class UmbrellaTreeCanopyGenFeature extends GenFeature {
                     * (1.0 - progress * progress * progress));
             final int existing = branch.getRadius(state);
             if (desired > existing) {
-                clearShellObstacles(level, pos, desired);
                 branch.setRadius(level, pos, desired, null);
             }
         }
@@ -677,7 +661,6 @@ public final class UmbrellaTreeCanopyGenFeature extends GenFeature {
             final BlockState state = level.getBlockState(pos);
             final int existing = state.getBlock() instanceof BranchBlock branch ? branch.getRadius(state) : 0;
             if (desired > existing) {
-                clearShellObstacles(level, pos, desired);
                 supportingBranch.setRadius(level, pos, desired, null);
             }
             placed++;

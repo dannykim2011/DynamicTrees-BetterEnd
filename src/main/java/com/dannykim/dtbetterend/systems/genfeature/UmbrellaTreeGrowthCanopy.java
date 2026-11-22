@@ -1,4 +1,4 @@
-package com.dannykim.dtbetterend.systems.featuregen;
+package com.dannykim.dtbetterend.systems.genfeature;
 
 import com.dtteam.dynamictrees.api.network.MapSignal;
 import com.dtteam.dynamictrees.block.branch.BranchBlock;
@@ -23,9 +23,9 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
-import static com.dannykim.dtbetterend.systems.featuregen.UmbrellaTreeCanopyGenFeature.MAX_RADIUS;
-import static com.dannykim.dtbetterend.systems.featuregen.UmbrellaTreeCanopyGenFeature.MEMBRANE_BLOCK;
-import static com.dannykim.dtbetterend.systems.featuregen.UmbrellaTreeCanopyGenFeature.TARGET_BLOCK;
+import static com.dannykim.dtbetterend.systems.genfeature.UmbrellaTreeCanopyGenFeature.MAX_RADIUS;
+import static com.dannykim.dtbetterend.systems.genfeature.UmbrellaTreeCanopyGenFeature.MEMBRANE_BLOCK;
+import static com.dannykim.dtbetterend.systems.genfeature.UmbrellaTreeCanopyGenFeature.TARGET_BLOCK;
 
 public final class UmbrellaTreeGrowthCanopy {
     private UmbrellaTreeGrowthCanopy() {
