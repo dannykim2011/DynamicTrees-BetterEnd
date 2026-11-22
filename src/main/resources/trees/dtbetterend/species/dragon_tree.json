@@ -30,8 +30,7 @@
         "min_trunk_radius": 13
       }
     },
-    "dtbetterend:mound",
-    "dtbetterend:clear_volume"
+    "dtbetterend:mound"
   ],
   "world_gen_acceptable_soils": [
     "shadow_grass"

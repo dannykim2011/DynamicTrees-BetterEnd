@@ -1,4 +1,4 @@
-package com.dannykim.dtbetterend.systems.featuregen;
+package com.dannykim.dtbetterend.systems.genfeature;
 
 import com.dtteam.dynamictrees.block.leaves.DynamicLeavesBlock;
 import com.dtteam.dynamictrees.systems.genfeature.GenFeatureConfiguration;

@@ -155,6 +155,7 @@ tasks.withType(ProcessResources).configureEach {
 tasks.named('jar', Jar).configure {
     manifest {
         attributes(
+                'MixinConfigs': 'dtbetterend.mixins.json',
                 'Specification-Title': project.name,
                 'Specification-Vendor': 'Max Hyper',
                 'Specification-Version': '1',
