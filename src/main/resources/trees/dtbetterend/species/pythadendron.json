@@ -35,7 +35,6 @@
       }
     },
     "dtbetterend:mound",
-    "dtbetterend:clear_volume",
     "dtbetterend:remove_broken_chorus"
   ],
   "world_gen_acceptable_soils": [

@@ -118,6 +118,7 @@ tasks.withType(Jar).configureEach {
 }
 
 tasks.named('jar') {
+    manifest.attributes('MixinConfigs': 'dtbetterend.mixins.json')
     finalizedBy 'reobfJar'
 }
 
