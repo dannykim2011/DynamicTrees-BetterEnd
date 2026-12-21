@@ -1,6 +1,6 @@
 ## Dynamic Trees for BetterEnd
 
-If you want to use the dt-plus dependency in 26.1.2, please use the files found this [link](https://github.com/dannykim2011/DynamicTreesPlus/releases/latest).
+If you want to use Dynamic Trees Plus in 26.1.2, please use the files from [this release](https://github.com/dannykim2011/DynamicTreesPlus/releases/latest).
 
 Bring Dynamic Trees support to the trees and giant fungi added by BetterEnd.
 
